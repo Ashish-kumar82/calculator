@@ -1,0 +1,51 @@
+#calculator{
+    border: 1px solid rgb(156, 153, 153);
+    border-radius: 5px;
+    width: 200px;
+    background-color: rgb(81, 80, 79);
+}
+
+#display{
+    margin: 10px;
+    width: 85%;
+    font-size: 25px;
+    background-color: cadetblue;
+    border: 1px solid black;
+}
+
+#button_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.button{
+    height: 45px;
+    width: 45px;
+    margin: 3px;
+    background-color: rgb(122, 113, 187);
+}
+#C{
+    background-color: coral;
+}
+
+#percentage{
+    background-color: coral;
+}
+#equal{
+    background-color:coral ;
+}
+#plus{
+    background-color: coral;
+}
+#minus{
+    background-color: coral;
+}
+#multi{
+    background-color: coral;
+}
+#divide{
+    background-color: coral;
+}
+#cut{
+    background-color: coral;
+}
